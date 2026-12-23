@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "npx --yes serve@14 -l 8000 .",
+    "deploy:worker": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.2"
+  },"name": "1c-assistant"
+}
